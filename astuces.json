@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "astuces": [
+    {
+      "date": "2026-12-14",
+      "bonjour": "Bonjour ! C'est Daily, prêt à cuisiner comme un chef aujourd'hui ?",
+      "titre": "Ta poêle est-elle assez chaude ?",
+      "texte": "Mets quelques gouttes d'eau dans ta poêle en inox chaude : si elles rebondissent comme des billes, c'est assez chaud, ça ne collera pas. Si elles s'évaporent tout de suite, attends encore un peu.",
+      "etapes": ["Poêle inox à sec", "Quelques gouttes d'eau", "Elles dansent, c'est prêt"],
+      "image": "images/2026-12-14-poele-gouttes-eau.webp",
+      "categorie": "pro"
+    }
+  ]
+}
