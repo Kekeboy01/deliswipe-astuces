@@ -6,8 +6,90 @@
       "bonjour": "Bonjour ! C'est Daily, prêt à cuisiner comme un chef aujourd'hui ?",
       "titre": "Ta poêle est-elle assez chaude ?",
       "texte": "Mets quelques gouttes d'eau dans ta poêle en inox chaude : si elles rebondissent comme des billes, c'est assez chaud, ça ne collera pas. Si elles s'évaporent tout de suite, attends encore un peu.",
-      "etapes": ["Poêle inox à sec", "Quelques gouttes d'eau", "Elles dansent, c'est prêt"],
+      "etapes": [
+        "Poêle inox à sec",
+        "Quelques gouttes d'eau",
+        "Elles dansent, c'est prêt"
+      ],
       "image": "images/2026-12-14-poele-gouttes-eau.webp",
+      "categorie": "pro"
+    },
+    {
+      "date": "2026-12-15",
+      "bonjour": "Bonjour ! C'est Daily, on commence la semaine en chef organisé ?",
+      "titre": "Tout préparer avant d'allumer le feu",
+      "texte": "En restaurant, on appelle ça la mise en place : ingrédients coupés, pesés et à portée de main avant de commencer. Après, on cuisine sans courir et sans rien brûler.",
+      "etapes": [
+        "Lire la recette en entier",
+        "Tout couper et peser",
+        "Seulement ensuite, le feu"
+      ],
+      "image": "images/2026-12-15-mise-en-place.webp",
+      "categorie": "pro"
+    },
+    {
+      "date": "2026-12-16",
+      "bonjour": "Bonjour ! C'est Daily, prêt à faire dorer comme au restaurant ?",
+      "titre": "Ne surcharge jamais ta poêle",
+      "texte": "Trop de morceaux à la fois, la température chute et ça bout au lieu de dorer. Saisis en deux fois, poêle bien chaude, avec de l'espace entre les morceaux.",
+      "etapes": [
+        "Poêle bien chaude",
+        "De l'espace entre les morceaux",
+        "On ne touche pas 2 minutes"
+      ],
+      "image": "images/2026-12-16-poele-pas-surchargee.webp",
+      "categorie": "pro"
+    },
+    {
+      "date": "2026-12-17",
+      "bonjour": "Bonjour ! C'est Daily, aujourd'hui on apprend la patience du chef.",
+      "titre": "Laisse reposer la viande",
+      "texte": "Quelques minutes de repos sous une feuille d'aluminium posée sans serrer : les jus se redistribuent dans la viande et elle reste tendre à la découpe.",
+      "etapes": [
+        "Sortir la viande du feu",
+        "Couvrir sans serrer",
+        "Attendre quelques minutes"
+      ],
+      "image": "images/2026-12-17-repos-viande.webp",
+      "categorie": "pro"
+    },
+    {
+      "date": "2026-12-18",
+      "bonjour": "Bonjour ! C'est Daily, un petit secret pour tes pâtes, ça te dit ?",
+      "titre": "Garde l'eau de cuisson des pâtes",
+      "texte": "Une louche d'eau de cuisson dans la sauce : l'amidon qu'elle contient lie la sauce aux pâtes et la rend crémeuse, sans crème.",
+      "etapes": [
+        "Avant d'égoutter, garder une louche",
+        "L'ajouter à la sauce",
+        "Mélanger, ça devient crémeux"
+      ],
+      "image": "images/2026-12-18-eau-pates.webp",
+      "categorie": "pro"
+    },
+    {
+      "date": "2026-12-19",
+      "bonjour": "Bonjour ! C'est Daily, on met de l'ordre dans la cocotte ?",
+      "titre": "Les légumes durs d'abord",
+      "texte": "Carottes et pommes de terre en premier, courgettes et épinards à la fin. Et des morceaux de même taille, pour que tout cuise en même temps.",
+      "etapes": [
+        "Morceaux de même taille",
+        "Légumes durs en premier",
+        "Légumes tendres à la fin"
+      ],
+      "image": "images/2026-12-19-ordre-legumes.webp",
+      "categorie": "pro"
+    },
+    {
+      "date": "2026-12-20",
+      "bonjour": "Bonjour ! C'est Daily, dimanche en sécurité dans la cuisine ?",
+      "titre": "Une planche qui ne glisse pas",
+      "texte": "Un torchon humide sous la planche à découper, et elle ne bouge plus pendant que tu coupes. Simple, pro, et tes doigts te disent merci.",
+      "etapes": [
+        "Mouiller un torchon",
+        "Le poser sous la planche",
+        "Couper en sécurité"
+      ],
+      "image": "images/2026-12-20-planche-stable.webp",
       "categorie": "pro"
     }
   ]
