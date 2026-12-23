@@ -8,7 +8,11 @@ La même astuce sert à Facebook et Instagram (publication à midi).
 1. Crée une branche, par exemple `semaine-2026-12-21`.
 2. Ajoute les astuces de la semaine à la fin de la liste dans `astuces.json`, et leurs images dans `images/`.
 3. Ouvre une « pull request » vers `main`. La vérification automatique se lance : elle doit être verte ✅.
-4. Jérémy relit et valide (« Merge »). **Rien n'arrive sur le site sans son accord.**
+4. **Claude relit et met en ligne tout seul**, chaque soir vers 18 h 45 (accord de Jérémy du 23/12/2026). Jérémy n'a plus rien à envoyer ni à valider.
+   Claude corrige les petites erreurs (format, sécurité alimentaire). S'il a un vrai doute, il laisse la proposition ouverte et prévient Jérémy.
+
+**Tu ne peux pas envoyer d'images ?** Ouvre quand même la proposition avec les textes, et mets les images en texte (base64) dans `depot/semaine-AAAA-MM-JJ.html`. Claude les transforme en fichiers `images/`.
+Dépose la semaine suivante **au plus tard le vendredi**. Il faut toujours au moins 3 jours d'avance.
 
 Ne pousse jamais directement sur `main`, ne supprime pas les anciennes astuces (le site s'en sert si une astuce manque).
 
