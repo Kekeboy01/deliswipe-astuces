@@ -91,6 +91,97 @@
       ],
       "image": "images/2026-12-20-planche-stable.webp",
       "categorie": "pro"
+    },
+    {
+      "date": "2026-12-21",
+      "bonjour": "Bonjour ! C'est Daily, on prépare une belle volaille dorée ?",
+      "titre": "Sors ta volaille du frigo à temps",
+      "texte": "Une volaille froide au centre cuit de travers : peau déjà dorée, cœur encore en retard. Sors-la du frigo 45 à 60 minutes avant le four, pas plus, et elle cuira régulière.",
+      "etapes": [
+        "Sors la volaille 45 à 60 minutes avant cuisson, jamais toute une matinée.",
+        "Éponge bien la peau : une peau sèche dore, une peau mouillée bout.",
+        "Sale la peau juste avant d'enfourner pour garder le croustillant."
+      ],
+      "image": "images/2026-12-21-volaille-frigo.webp",
+      "categorie": "pro"
+    },
+    {
+      "date": "2026-12-22",
+      "bonjour": "Bonjour ! C'est Daily, ta volaille est encore au congélateur ?",
+      "titre": "Décongèle au frigo, jamais sur le plan de travail",
+      "texte": "Sur le plan de travail, l'extérieur tiédit pendant que le cœur reste gelé, le terrain parfait pour les bactéries. Au frigo, sur une grille au-dessus d'une assiette, ça décongèle lentement et proprement.",
+      "etapes": [
+        "Compte 24 heures au frigo pour une pièce de 1,5 à 2 kg, plus si elle est plus grosse.",
+        "Pose-la sur une grille, assiette en dessous pour récupérer le jus.",
+        "Une fois décongelée, cuisine-la dans les 24 heures et ne la recongèle jamais crue."
+      ],
+      "image": "images/2026-12-22-decongelation-frigo.webp",
+      "categorie": "conservation"
+    },
+    {
+      "date": "2026-12-23",
+      "bonjour": "Bonjour ! C'est Daily, on prend de l'avance pour le réveillon ?",
+      "titre": "Tes sauces de fête, fais-les la veille",
+      "texte": "Une sauce mijotée gagne à passer une nuit au frigo : les goûts se marient et la texture se pose. Le soir du réveillon, tu n'as plus qu'à réchauffer doucement.",
+      "etapes": [
+        "Prépare la sauce la veille, refroidis-la vite dans un récipient peu profond.",
+        "Garde-la au frigo, film au contact si elle a de la crème.",
+        "Réchauffe à feu doux sans la faire bouillir fort, puis monte-la au beurre froid hors du feu."
+      ],
+      "image": "images/2026-12-23-sauces-veille.webp",
+      "categorie": "organisation"
+    },
+    {
+      "date": "2026-12-24",
+      "bonjour": "Bonjour ! C'est Daily, prêt à servir bien chaud ce soir ?",
+      "titre": "Réveillon : chauffe tes plats de service",
+      "texte": "Un plat de service froid vole la chaleur de ce que tu poses dedans. Passe tes plats et assiettes 10 minutes au four éteint mais encore tiède, ou sous l'eau chaude, et tout arrive chaud à table.",
+      "etapes": [
+        "Mets les plats de service dans le four éteint après la cuisson, porte fermée.",
+        "Sors la viande du four un peu avant la température visée, elle finit en reposant. Pour une volaille, vérifie 74 °C à cœur avant de servir.",
+        "Dresse sur assiettes tièdes, sauce en dernier."
+      ],
+      "image": "images/2026-12-24-plats-service-tiedes.webp",
+      "categorie": "pro"
+    },
+    {
+      "date": "2026-12-25",
+      "bonjour": "Joyeux Noël ! C'est Daily, on range bien les restes ?",
+      "titre": "Les restes, refroidis-les vite et en couches fines",
+      "texte": "Un gros plat chaud mis tel quel au frigo refroidit trop lentement au centre. Répartis les restes en boîtes peu profondes, 2 heures maximum à température ambiante, puis au frigo.",
+      "etapes": [
+        "Transvase en boîtes peu profondes, couches de 5 cm maximum.",
+        "Laisse tiédir brièvement, puis frigo sans attendre le soir.",
+        "Mange les restes de volaille et de sauce dans les 2 à 3 jours."
+      ],
+      "image": "images/2026-12-25-restes-refroidis-vite.webp",
+      "categorie": "conservation"
+    },
+    {
+      "date": "2026-12-26",
+      "bonjour": "Bonjour ! C'est Daily, on donne une seconde vie aux restes ?",
+      "titre": "Le lendemain, transforme au lieu de réchauffer",
+      "texte": "La volaille restante réchauffée telle quelle sèche. Effilochée dans un bouillon, en tourte, en salade tiède ou en croquettes, elle redevient un vrai plat.",
+      "etapes": [
+        "Effiloche la viande à froid, elle se détache mieux.",
+        "Garde la peau croustillante à part, repassée 5 minutes au four chaud.",
+        "Ajoute un élément frais et acide, herbes ou citron, pour réveiller le plat."
+      ],
+      "image": "images/2026-12-26-lendemain-transforme.webp",
+      "categorie": "anti-gaspi"
+    },
+    {
+      "date": "2026-12-27",
+      "bonjour": "Bonjour ! C'est Daily, on ne jette surtout pas la carcasse !",
+      "titre": "La carcasse, c'est ton bouillon de la semaine",
+      "texte": "Une carcasse de volaille jetée, c'est un bouillon perdu. Couvert d'eau froide, avec les parures de légumes, 1 heure à petit frémissement, et ta semaine a sa base.",
+      "etapes": [
+        "Couvre la carcasse d'eau froide, porte lentement à frémissement, écume.",
+        "Ajoute oignon, carotte, céleri, thym, laurier, sans saler au départ.",
+        "Filtre, refroidis vite, puis frigo 3 jours ou congélateur en portions."
+      ],
+      "image": "images/2026-12-27-carcasse-bouillon.webp",
+      "categorie": "anti-gaspi"
     }
   ]
 }
